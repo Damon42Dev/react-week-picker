@@ -3,6 +3,15 @@
   "version": "0.1.0",
   "description": "A lightweight React week picker (Monday-start) written in TypeScript. Click any day to select its whole week.",
   "license": "MIT",
+  "author": "damon42Dev <damonwang42@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Damon42Dev/react-week-picker.git"
+  },
+  "homepage": "https://github.com/Damon42Dev/react-week-picker#readme",
+  "bugs": {
+    "url": "https://github.com/Damon42Dev/react-week-picker/issues"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
