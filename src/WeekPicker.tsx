@@ -24,8 +24,16 @@ export function WeekPicker({
   accentColour = '',
   hoverStyle,
 }: WeekPickerProps) {
-  const { date, week, weeks, onDayClick, handlePrevMonthClick, handleNextMonthClick } =
-    useWeekPicker({ dateValue, invalidDays, onPageChange });
+  const {
+    date,
+    week,
+    weeks,
+    onDayClick,
+    handlePrevMonthClick,
+    handleNextMonthClick,
+    handleCurrentWeekClick,
+    isCurrentWeek,
+  } = useWeekPicker({ dateValue, invalidDays, onPageChange });
 
   useEffect(() => {
     onChange(week);
@@ -41,6 +49,14 @@ export function WeekPicker({
     <div className="wp-root" style={style}>
       <div className="wp-title">
         <div className="wp-caption">{`${MONTHS[date.getMonth()]} ${date.getFullYear()}`}</div>
+        <button
+          type="button"
+          className="wp-today"
+          onClick={handleCurrentWeekClick}
+          disabled={isCurrentWeek}
+        >
+          This week
+        </button>
         <div className="wp-arrows">
           <button type="button" className="wp-arrow" aria-label="Previous month" onClick={handlePrevMonthClick}>
             <Chevron direction="left" />
@@ -66,6 +82,7 @@ export function WeekPicker({
               if (day.isFirstDayOfTheWeek) cls.push('wp-first');
               if (day.isLastDayOfTheWeek) cls.push('wp-last');
               if (day.isInvalidDay) cls.push('wp-invalid');
+              if (day.month !== 'current') cls.push('wp-outside');
               return (
                 <div
                   key={day.date}

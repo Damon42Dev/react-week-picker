@@ -1,6 +1,6 @@
 {
   "name": "react-week-picker-ts",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A lightweight React week picker (Monday-start) written in TypeScript. Click any day to select its whole week.",
   "license": "MIT",
   "author": "damon42Dev <damonwang42@gmail.com>",

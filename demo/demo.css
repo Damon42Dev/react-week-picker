@@ -1,0 +1,39 @@
+.demo-info {
+  margin: 16px 0 0;
+  padding: 4px 16px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06), 0 4px 16px rgba(16, 24, 40, 0.08);
+  color: #1f2328;
+  font-size: 0.875rem;
+}
+.demo-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+}
+.demo-row + .demo-row { border-top: 1px solid #eef0f2; }
+.demo-label { display: flex; flex-direction: column; gap: 2px; margin: 0; font-weight: 600; white-space: nowrap; }
+.demo-label code { font-weight: 400; color: #8c929a; font-size: 0.75rem; }
+.demo-row dd {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.demo-range { gap: 0 6px; font-weight: 600; color: #154d93; }
+.demo-range span { white-space: nowrap; }
+.demo-dash { color: #8c929a; font-weight: 400; }
+.demo-muted { color: #8c929a; }
+.demo-chip {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #f2f4f6;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.75rem;
+}

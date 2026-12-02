@@ -49,6 +49,22 @@ export function useWeekPicker({ dateValue, invalidDays, onPageChange }: Options)
     setWeek(getWeek(parseISO(day.date)));
   }, []);
 
+  const handleCurrentWeekClick = useCallback(() => {
+    const today = startOfDay(new Date());
+    const month = startOfMonth(today);
+    if (month.getTime() !== startOfMonth(date).getTime()) {
+      onPageChange(toDateString(month));
+      setDate(month);
+    }
+    setWeek(getWeek(today));
+  }, [date, onPageChange]);
+
+  const today = new Date();
+  const isCurrentWeek =
+    toDateString(week.firstDay) === toDateString(getWeek(today).firstDay) &&
+    date.getMonth() === today.getMonth() &&
+    date.getFullYear() === today.getFullYear();
+
   return {
     date,
     week,
@@ -56,5 +72,7 @@ export function useWeekPicker({ dateValue, invalidDays, onPageChange }: Options)
     onDayClick,
     handlePrevMonthClick: () => changeMonth(-1),
     handleNextMonthClick: () => changeMonth(1),
+    handleCurrentWeekClick,
+    isCurrentWeek,
   };
 }
