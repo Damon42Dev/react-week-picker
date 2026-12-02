@@ -1,0 +1,83 @@
+.wp-root {
+  --wp-accent: #154d93;
+  --wp-hover-border: transparent;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 290px;
+  padding: 0 5px 5px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.wp-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: calc(100% - 20px);
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: bold;
+}
+.wp-caption { color: var(--wp-accent); }
+.wp-arrows { display: flex; justify-content: center; align-items: center; }
+.wp-arrow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 25px;
+  height: 25px;
+  margin-left: 3px;
+  padding: 0;
+  border: 0;
+  border-radius: 15%;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  transition: 0.2s ease-in;
+}
+.wp-arrow:hover { background: var(--wp-accent); }
+.wp-dow {
+  display: flex;
+  justify-content: space-between;
+  width: calc(100% - 10px);
+  font-size: 1rem;
+}
+.wp-dow-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 37px;
+  height: 32px;
+}
+.wp-weeks { width: calc(100% - 10px); }
+.wp-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px 0;
+  border: 2px dashed #fff;
+  border-radius: 35px;
+}
+.wp-row:hover { border-color: var(--wp-hover-border); }
+.wp-day {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 37px;
+  height: 32px;
+  padding: 0;
+  border-radius: 50%;
+  font-size: 17px;
+  font-weight: 400;
+  color: #000;
+  cursor: pointer;
+  user-select: none;
+}
+.wp-day:hover { background: var(--wp-accent); }
+.wp-first { border-top-left-radius: 35px; border-bottom-left-radius: 35px; }
+.wp-last { border-top-right-radius: 35px; border-bottom-right-radius: 35px; }
+.wp-selected { background: var(--wp-accent); border-radius: 0; }
+.wp-selected.wp-first { border-top-left-radius: 35px; border-bottom-left-radius: 35px; }
+.wp-selected.wp-last { border-top-right-radius: 35px; border-bottom-right-radius: 35px; }
+.wp-invalid { opacity: 0.4; cursor: not-allowed; }
